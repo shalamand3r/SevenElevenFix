@@ -1,0 +1,6 @@
+*.dylib
+*.deb
+.DS_Store
+ipa/
+profiles/
+scripts/
