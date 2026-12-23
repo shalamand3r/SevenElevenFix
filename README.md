@@ -3,6 +3,15 @@
 
 ---
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="SevenElevenFixIconDark.png">
+    <img src="SevenElevenFixIconLight.png" width="280" alt="SevenElevenFix icon" style="border-radius: 18px;">
+  </picture>
+</p>
+
+---
+
 ## Compatibility
 
 Supports **rootless jailbreaks** on iOS 16.0 and later (7-Eleven requires iOS 16.0+). Tested on **iOS 17.0 with Dopamine**.
